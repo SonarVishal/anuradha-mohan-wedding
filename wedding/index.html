@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Anuradha & Mohan | Wedding Invitation</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#b88a44">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+</head>
+
+<body>
+
+<!--================ Flower Animation ================-->
+
+<div id="petal-container"></div>
+
+<!--================ Music ================-->
+
+<audio id="bgMusic" loop>
+    <source src="music/wedding.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-btn">
+    <i class="fa-solid fa-music"></i>
+</button>
+
+<!--================ Navbar ================-->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            A & M
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#countdown">Countdown</a></li>
+
+            <li><a href="#family">Families</a></li>
+
+            <li><a href="#events">Events</a></li>
+
+            <li><a href="#location">Location</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+        <div class="menu-btn">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<!--================ Hero Section ================-->
+
+<section id="home" class="hero">
+
+    <div class="overlay"></div>
+
+    <img src="images/hero.jpg" class="hero-image">
+
+    <div class="hero-content" data-aos="fade-up">
+
+        <h3>WE ARE GETTING MARRIED</h3>
+
+        <h1>
+
+            Anuradha
+
+            <span>&</span>
+
+            Mohan
+
+        </h1>
+
+        <h2>
+
+            24 July 2026
+
+        </h2>
+
+        <p>
+
+            Together with our families,
+
+            We invite you to celebrate our wedding.
+
+        </p>
+
+        <a href="#countdown" class="hero-btn">
+
+            Save The Date
+
+        </a>
+
+    </div>
+
+    <div class="scroll-down">
+
+        <i class="fa-solid fa-angles-down"></i>
+
+    </div>
+
+</section>
+
+<!--================ Countdown ================-->
+
+<section id="countdown" class="countdown">
+
+    <div class="section-title" data-aos="fade-up">
+
+        <h2>Countdown</h2>
+
+        <p>We're counting down to our special day ❤️</p>
+
+    </div>
+
+    <div class="countdown-container">
+
+        <div class="time-box">
+
+            <h1 id="days">00</h1>
+
+            <span>Days</span>
+
+        </div>
+
+        <div class="time-box">
+
+            <h1 id="hours">00</h1>
+
+            <span>Hours</span>
+
+        </div>
+
+        <div class="time-box">
+
+            <h1 id="minutes">00</h1>
+
+            <span>Minutes</span>
+
+        </div>
+
+        <div class="time-box">
+
+            <h1 id="seconds">00</h1>
+
+            <span>Seconds</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- part 2 -->
+
+<!--================ OUR FAMILIES =================-->
+
+<section id="family" class="family">
+
+    <div class="section-title" data-aos="fade-up">
+        <h2>Our Families</h2>
+        <p>The people who made this day possible</p>
+    </div>
+
+    <div class="family-container">
+
+        <!-- Bride Family -->
+
+        <div class="family-card" data-aos="fade-right">
+
+            <div class="family-image">
+                <img src="images/bride-family.jpg" alt="Bride Family">
+            </div>
+
+            <div class="family-content">
+
+                <h2>Anuradha's Family</h2>
+
+                <ul>
+
+                    <li>
+                        <strong>Father :</strong>
+                        <span>Mr. Mohan BhavlalSheth Vispute</span>
+                    </li>
+
+                    <li>
+                        <strong>Mother :</strong>
+                        <span>Mrs. Manisha MohanSheth Vispute</span>
+                    </li>
+
+                    <li>
+                        <strong>Brother :</strong>
+                        <span>Ganesh MohanSheth Vispute</span>
+                    </li>
+
+                    <li>
+                        <strong>Sister :</strong>
+                        <span>Divya MohanSheth Vispute</span>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Groom Family -->
+
+        <div class="family-card" data-aos="fade-left">
+
+            <div class="family-image">
+                <img src="images/groom-family.jpg" alt="Groom Family">
+            </div>
+
+            <div class="family-content">
+
+                <h2>Mohan's Family</h2>
+
+                <ul>
+
+                    <li>
+                        <strong>Father :</strong>
+                        <span>Mr. Gajanan BhikariSheth Dusane </span>
+                    </li>
+
+                    <li>
+                        <strong>Mother :</strong>
+                        <span>Mrs. Bharti GajananSheth Dusane</span>
+                    </li>
+
+                    <li>
+                        <strong>Brother :</strong>
+                        <span>Ujjwal GajananSheth Dusane</span>
+                    </li>
+
+
+                    <li>
+                        <strong>Sister :</strong>
+                        <span>Upasana GajananSheth Dusane</span>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--================ EVENT DETAILS =================-->
+
+<section id="events" class="events">
+
+    <div class="section-title" data-aos="fade-up">
+        <h2>Wedding Events</h2>
+        <p>Celebrate every beautiful moment with us</p>
+    </div>
+
+    <div class="event-container">
+
+        <!-- Engagement -->
+
+        <div class="event-card" data-aos="zoom-in">
+
+            <img src="images/engagement.jpg" alt="Engagement">
+
+            <div class="event-content">
+
+                <i class="fa-solid fa-ring"></i>
+
+                <h3>Engagement</h3>
+
+                <p><strong>Date :</strong> 23 July 2026</p>
+
+                <p><strong>Time :</strong> 04:00 PM</p>
+
+                <p><strong>Venue :</strong> SaiBaba Mandir Hall</p>
+
+                <a href="#" class="event-btn">
+                    View Map
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Haldi -->
+
+        <div class="event-card" data-aos="zoom-in" data-aos-delay="150">
+
+            <img src="images/haldi.jpg" alt="Haldi">
+
+            <div class="event-content">
+
+                <i class="fa-solid fa-leaf"></i>
+
+                <h3>Haldi Ceremony</h3>
+
+                <p><strong>Date :</strong> 23 July 2026</p>
+
+                <p><strong>Time :</strong> 05:30 PM</p>
+
+                <p><strong>Venue :</strong> SaiBaba Mandir Hall</p>
+
+                <a href="#" class="event-btn">
+                    View Map
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Wedding -->
+
+        <div class="event-card" data-aos="zoom-in" data-aos-delay="300">
+
+            <img src="images/wedding.jpg" alt="Wedding">
+
+            <div class="event-content">
+
+                <i class="fa-solid fa-heart"></i>
+
+                <h3>Wedding Ceremony</h3>
+
+                <p><strong>Date :</strong> 24 July 2026</p>
+
+                <p><strong>Time :</strong> 11:35 AM</p>
+
+                <p><strong>Venue :</strong> SaiBaba Mandir Hall</p>
+
+                <a href="#" class="event-btn">
+                    View Map
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Reception -->
+
+        <div class="event-card" data-aos="zoom-in" data-aos-delay="450">
+
+            <img src="images/reception.jpg" alt="Reception">
+
+            <div class="event-content">
+
+                <i class="fa-solid fa-champagne-glasses"></i>
+
+                <h3>Reception</h3>
+
+                <p><strong>Date :</strong> 24 July 2026</p>
+
+                <p><strong>Time :</strong> 12:00 PM</p>
+
+                <p><strong>Venue :</strong> SaiBaba Mandir Hall</p>
+
+                <a href="#" class="event-btn">
+                    View Map
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- part 3 -->
+
+<!--================ LOCATION =================-->
+
+<section id="location" class="location">
+
+    <div class="section-title" data-aos="fade-up">
+        <h2>Wedding Venue</h2>
+        <p>We are excited to celebrate with you</p>
+    </div>
+
+    <div class="location-container">
+
+        <div class="location-info" data-aos="fade-right">
+
+            <h3>Sai Baba Mandir Hall</h3>
+
+            <p>
+                Sai Baba Mandir Hall Paldhi, Tal.Dharangao, Dist.Jalgaon
+            </p>
+
+            <a href="https://www.google.com/maps/place/Sai+Mangal+Karyalay+paldhi+(Jalgaon)/@21.0220005,75.451404,569m/data=!3m1!1e3!4m6!3m5!1s0x3bd911384cff9c87:0xaa42909b3ee14e8e!8m2!3d21.0217459!4d75.4507603!16s%2Fg%2F11frl209wk!5m1!1e4?authuser=0&entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank"
+                class="map-btn">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                Open in Google Maps
+
+            </a>
+
+        </div>
+
+        <div class="map" data-aos="fade-left">
+
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2836.8487454228125!2d75.44818537379697!3d21.021750888022154!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd911384cff9c87%3A0xaa42909b3ee14e8e!2sSai%20Mangal%20Karyalay%20paldhi%20(Jalgaon)!5e1!3m2!1sen!2sin!4v1784096385597!5m2!1sen!2sin"
+                width="100%" 
+                height="400" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--================ CONTACT =================-->
+
+<section id="contact" class="contact">
+
+    <div class="section-title" data-aos="fade-up">
+
+        <h2>Contact Us</h2>
+
+        <p>For any assistance feel free to contact us</p>
+
+    </div>
+
+    <div class="contact-container">
+
+        <!-- Bride Side -->
+
+        <div class="contact-card" data-aos="fade-right">
+
+            <h3>Bride Side</h3>
+
+            <h4>Anuradha's Family</h4>
+
+            <p>Mr. Umesh Sonar</p>
+
+            <a href="tel:+917021187007" class="contact-btn">
+
+                <i class="fa-solid fa-phone"></i>
+
+                Call
+
+            </a>
+
+            <a href="https://wa.me/+917021187007"
+                target="_blank"
+                class="contact-btn whatsapp">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                WhatsApp
+
+            </a>
+
+        </div>
+
+        <!-- Groom Side -->
+
+        <div class="contact-card" data-aos="fade-left">
+
+            <h3>Groom Side</h3>
+
+            <h4>Mohan's Family</h4>
+
+            <p> Mr. GajananSheth  Dusane </p>
+
+            <a href="tel:+918698514931" class="contact-btn">
+
+                <i class="fa-solid fa-phone"></i>
+
+                Call
+
+            </a>
+
+            <a href="https://wa.me/+918698514931"
+                target="_blank"
+                class="contact-btn whatsapp">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                WhatsApp
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--================ FOOTER =================-->
+
+<footer>
+
+    <div class="footer-content">
+
+        <h2>Anuradha <span>&</span> Mohan</h2>
+
+        <p>24 July 2026</p>
+
+        <p>
+
+            Thank you for being a part of our special day ❤️
+
+        </p>
+        
+    </div>
+
+    <div class="created-by">
+    <h6>Created By</h6>
+    <h6 class="name">Vishal Sonar</h6>
+    </div>
+
+</footer>
+
+<!--================ FLOATING BUTTONS =================-->
+
+<a href="https://wa.me/+917620823371"
+    class="floating-whatsapp"
+    target="_blank">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+<a href="tel:+917620823371"
+    class="floating-call">
+
+    <i class="fa-solid fa-phone"></i>
+
+</a>
+
+<!--================ JAVASCRIPT =================-->
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="js/script.js"></script>
+
+<script src="js/countdown.js"></script>
+
+<script src="js/music.js"></script>
+
+<script src="js/petals.js"></script>
+
+<script src="js/pwa.js"></script>
+
+<script>
+
+AOS.init({
+
+    duration:1200,
+
+    once:false,
+
+    offset:120
+
+});
+
+</script>
+
+</body>
+
+</html>

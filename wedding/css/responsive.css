@@ -1,0 +1,473 @@
+/*=========================================
+RESPONSIVE CSS
+=========================================*/
+
+/*==============================
+Large Laptop (1400px)
+==============================*/
+
+@media(max-width:1400px){
+
+section{
+    padding:90px 6%;
+}
+
+.hero-content h1{
+    font-size:75px;
+}
+
+.event-container{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+/*==============================
+Laptop (1200px)
+==============================*/
+
+@media(max-width:1200px){
+
+.hero-content h1{
+    font-size:65px;
+}
+
+.section-title h2{
+    font-size:45px;
+}
+
+.family-container{
+    grid-template-columns:1fr;
+}
+
+.location-container{
+    grid-template-columns:1fr;
+}
+
+.contact-container{
+    grid-template-columns:1fr;
+}
+
+.countdown-container{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+/*==============================
+Tablet (992px)
+==============================*/
+
+@media(max-width:992px){
+
+.nav-links{
+
+    position:fixed;
+
+    top:80px;
+
+    right:-100%;
+
+    width:280px;
+
+    height:100vh;
+
+    background:#fff;
+
+    flex-direction:column;
+
+    justify-content:flex-start;
+
+    align-items:center;
+
+    padding-top:60px;
+
+    gap:30px;
+
+    transition:.5s;
+
+    box-shadow:-5px 0 20px rgba(0,0,0,.1);
+
+}
+
+.nav-links.active{
+
+    right:0;
+
+}
+
+.menu-btn{
+
+    display:block;
+
+}
+
+.hero-content h1{
+
+    font-size:58px;
+
+}
+
+.hero-content h2{
+
+    font-size:28px;
+
+}
+
+.hero-content p{
+
+    font-size:17px;
+
+}
+
+.event-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.family-image{
+
+    width:150px;
+
+    height:150px;
+
+}
+
+}
+
+/*==============================
+Mobile (768px)
+==============================*/
+
+@media(max-width:768px){
+
+section{
+
+    padding:70px 20px;
+
+}
+
+.hero{
+
+    height:100vh;
+
+}
+
+.hero-content h3{
+
+    font-size:15px;
+
+    letter-spacing:3px;
+
+}
+
+.hero-content h1{
+
+    font-size:48px;
+
+}
+
+.hero-content h2{
+
+    font-size:24px;
+
+}
+
+.hero-content p{
+
+    font-size:15px;
+
+}
+
+.hero-btn{
+
+    padding:14px 30px;
+
+}
+
+.section-title h2{
+
+    font-size:38px;
+
+}
+
+.section-title p{
+
+    font-size:16px;
+
+}
+
+.countdown-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+
+}
+
+.time-box{
+
+    padding:30px 15px;
+
+}
+
+.time-box h1{
+
+    font-size:48px;
+
+}
+
+.family-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.family-card{
+
+    padding:30px;
+
+}
+
+.family-image{
+
+    width:130px;
+
+    height:130px;
+
+}
+
+.family-content h2{
+
+    font-size:32px;
+
+}
+
+.family-content li{
+
+    flex-direction:column;
+
+    gap:8px;
+
+    text-align:center;
+
+}
+
+.event-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.event-card img{
+
+    height:240px;
+
+}
+
+.location-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.contact-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.footer-content h2{
+
+    font-size:42px;
+
+}
+
+#music-btn{
+
+    width:55px;
+
+    height:55px;
+
+    top:85px;
+
+    right:20px;
+
+}
+
+.floating-whatsapp{
+
+    width:55px;
+
+    height:55px;
+
+    right:20px;
+
+    bottom:20px;
+
+}
+
+.floating-call{
+
+    width:55px;
+
+    height:55px;
+
+    right:20px;
+
+    bottom:90px;
+
+}
+
+}
+
+/*==============================
+Small Mobile (576px)
+==============================*/
+
+@media(max-width:576px){
+
+.logo{
+
+    font-size:28px;
+
+}
+
+.hero-content h1{
+
+    font-size:40px;
+
+}
+
+.hero-content h2{
+
+    font-size:20px;
+
+}
+
+.hero-content p{
+
+    line-height:1.7;
+
+}
+
+.hero-btn{
+
+    width:100%;
+
+}
+
+.countdown-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.time-box{
+
+    padding:25px;
+
+}
+
+.time-box h1{
+
+    font-size:44px;
+
+}
+
+.family-content h2{
+
+    font-size:28px;
+
+}
+
+.contact-card{
+
+    padding:30px 20px;
+
+}
+
+.contact-btn{
+
+    width:100%;
+
+    justify-content:center;
+
+}
+
+.map iframe{
+
+    height:300px;
+
+}
+
+.footer{
+
+    padding:60px 20px;
+
+}
+
+}
+
+/*==============================
+Extra Small Devices (400px)
+==============================*/
+
+@media(max-width:400px){
+
+.hero-content h1{
+
+    font-size:34px;
+
+}
+
+.hero-content h2{
+
+    font-size:18px;
+
+}
+
+.section-title h2{
+
+    font-size:30px;
+
+}
+
+.time-box h1{
+
+    font-size:38px;
+
+}
+
+.event-content{
+
+    padding:20px;
+
+}
+
+.event-content h3{
+
+    font-size:28px;
+
+}
+
+.location-info{
+
+    padding:25px;
+
+}
+
+.contact-card h3{
+
+    font-size:30px;
+
+}
+
+.footer-content h2{
+
+    font-size:34px;
+
+}
+
+}
